@@ -56,7 +56,9 @@ Video title: ...
 Description: ...
 Timestamps: ...
 ```
-The AI reads your video, asks **at least 6 questions** (with defaults — reply "ok") and asks for any
+Thumbnails are **click-first**: one viewer, the outcome shown big in 3D, 4 words, your
+real face supporting it. The AI
+reads your video, offers **3 concepts**, asks **at least 6 questions** (with defaults — reply "ok") and asks for any
 extra assets it needs, then gives you the prompt plus the order to attach the images in ChatGPT.
 Full message: **[templates/youtube-thumbnail.md](templates/youtube-thumbnail.md)**.
 
@@ -128,16 +130,17 @@ docs/
   07-workflow.md                  ← brief → decide → rounds → delete → check → save recipe
   08-reference-mode.md            ← reference image → your brand, with a full worked example
   09-human-made-look.md           ← why people can tell it's AI, and the rules that stop it
-  10-thumbnails.md                ← YouTube thumbnail workflow, specs, rules, photo tips
+  10-thumbnails.md                ← how viewers decide, workflow, rules, 7 layouts, 6 tests, photo bank
   11-photoshop-master.md          ← PSD layer plan, technique library, style playbooks, recipes
   12-mockups.md                   ← website/app mockup library M01–M15, capture guide, placement recipe
 models/                           ← GPT Image, Gemini/Nano Banana, Midjourney, Ideogram/Flux
 templates/                        ← mockup-showcase, fix-ai-slop, youtube-thumbnail, from-reference (start here), product ad, event flyer,
                                     business promo, carousel, infographic
 examples/thumbnail-grit-case-study.md ← real before → after: AI thumbnail → Photoshop-master remake
+examples/thumbnail-club-app.md    ← click-first thumbnail: from feature list to one question
 examples/flyer-desishub-case-study.md  ← Pinterest template → real, polished agency flyer with WOW
 examples/slop-vs-pro.md           ← 8 bad prompts rewritten as pro prompts (incl. a thumbnail)
-recipes/                          ← 10 reusable style recipes (Hot Sale, Worship Night, …)
+recipes/                          ← 13 reusable style recipes (Hot Sale, Worship Night, …)
 checklists/pre-publish.md         ← run before every post
 skill/pro-design-images/SKILL.md  ← agent skill version (Claude / Cowork / Claude Code)
 ```
@@ -181,6 +184,8 @@ skill/pro-design-images/SKILL.md  ← agent skill version (Claude / Cowork / Cla
 - [Avoid AI Slop: a guide for marketers & PR — Merritt Group](https://www.merrittgrp.com/mg-blog/avoid-ai-slop-guide-for-marketers-and-pr/) — negative constraints, explicit voice, human review.
 - [How to de-slopify your designs — UX Collective](https://uxdesign.cc/how-to-de-slopify-your-designs-4c40c57c1dc9) — glassmorphism, default styling, high density; reflect, remove, choose deliberately.
 - [How not to create AI slop — AIVA](https://www.aiva.ie/blog/how-not-to-create-ai-slop) — brief first, exclusions, generate in rounds, text handling, pre-publish checklist.
+- Thumbnail click psychology, the top-half TV test and the reference workflow are adapted from three
+  YouTube creator talks on thumbnails, including one by Kallaway.
 
 Brand names in the docs describe the reference carousel or serve as style anchors. Use your
 own brand assets in real work, and respect trademarks.

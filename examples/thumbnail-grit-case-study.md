@@ -4,6 +4,9 @@
 **Mode:** FIX MODE → FAITHFUL REMAKE + PHOTOSHOP MASTER ([AI.md §13, §14](../AI.md))
 **Result:** published as is — no edits.
 
+> Use this one for the **Photoshop craft**. For how much to put in a thumbnail, follow the simpler,
+> click-first example: [thumbnail-club-app.md](thumbnail-club-app.md).
+
 | Before (AI-generated) | After (final) |
 |---|---|
 | ![Before](images/grit-0-before-ai.jpg) | ![After](images/grit-3-photoshop-master-final.jpg) |

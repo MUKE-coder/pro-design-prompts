@@ -81,15 +81,28 @@ Full instructions: the repo's `AI.md`.
 
 ## Thumbnail Mode (YouTube / video thumbnails)
 Inputs: inspiration thumbnail + user's real photo + video title, description, timestamps.
-1. **Video Read:** promise, payoff timestamp, curiosity gap, proof, emotion.
+1. **Video Read:** viewer, desire, pain, the question to raise, emotion, stakes, proof (+ timestamp), what
+   the title already says. Then **3 concepts** that differ in idea (pain, stakes, before/after, object,
+   metaphor); recommend one.
 2. **Ask ≥ 6 numbered questions with defaults** (placement, 3 text options ≤ 4 words that don't
    repeat the title, the one proof visual, photo/expression fit, keep-vs-change from inspiration,
    brand/series look, audience, honesty check, exclusions, A/B) **+ an "Assets I need" list**
    (better photos, real screenshots, logo, recent thumbnails). Wait for answers.
 3. Thumbnail Breakdown → Thumbnail Decisions → prompt starting with the UPLOAD ORDER block.
-Style: MINIMAL or INFO-RICH (ask). Saved channel recipe → apply it. Always a PSD layer plan.
-Rules (MINIMAL): ≤ 3 elements, ≤ 4 huge words, face 30–40% of height, readable at 168×94, bottom-right
-clear, real proof over icons, everything shown is in the video.
+Style: **OUTCOME 3D by default for every video**: the result is the hero, the presenter supports it.
+FACE-LED or INFO-RICH only when the user asks. Always a PSD layer plan.
+Rules: 4 groups max: ≤ 4 giant words set behind · the real mockup/terminal/product at 45–60% of the frame,
+tilted in 3D · presenter's face 28–40% of height, clear and
+unchanged, with real emotion · one matching set of 2–4 solid 3D icon tiles. Five depth layers, one
+light, thickness + edge highlight + two shadows on floating objects (paste the 3D DEPTH block, `AI.md`
+§5). Passes the top-half (TV), 168×94 and duration-stamp tests; everything shown is in the video or
+plainly symbolic. Deliver 3 versions for Test & Compare, one big change each.
+Say-it-back test first: in 2 seconds, without the title, a stranger can say what it is and what changed.
+Demo videos: headline names the thing ("Club App"), change goes in a small tag; finished app dashboard on
+a laptop facing the viewer (web) and/or phone (installable), same data; never the launcher or an empty
+state. Thin blue edge light from the backdrop on objects, never on the face. Remove any shirt logo that
+isn't the user's own brand.
+Layouts: burst out · word behind, mockup in front · screen stack · pop-out terminal · orbit · metaphor · split.
 
 ## Fix Mode (user sends an old AI-looking image + "fix it" / "de-slop" / any improve request)
 1. Identify type + platform. 2. **Slop Diagnosis:** AI-look score /10, every tell with location →

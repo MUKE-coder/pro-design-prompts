@@ -60,7 +60,22 @@ Never: glitter, bokeh, gold sparkles, chrome text.
 
 ## Channel recipes (saved from approved work)
 
-### DEV TECH DARK — YouTube dev/framework thumbnails (INFO-RICH)
+### CLUB APP 3D — app demos and launches (THE DEFAULT CHANNEL LOOK)
+From the Club App thumbnail ([case study](../examples/thumbnail-club-app.md)).
+Near-black navy #050A1C with a royal-blue #1D4ED8 light pool behind the centre. Headline = the plain name
+of the thing in two giant white words split by the presenter's head, heavy rounded grotesque, thick 3D
+letters with deep-blue #12307A sides. One yellow #FFD400 tilted sticker under the second word, black
+italic, ≤ 2 words, saying what changed. Presenter = real photo, centred, chest up, face ~34% of height,
+no hands. Finished app on an unbranded laptop at left (screen facing us, turned ~15°) and a phone right
+of centre, in front, sharpest. The phone rises out of an object that means the old way (ledger, paper
+form, tangled cables…). Three thick satin tiles bottom-left in green #16A34A, orange #F97316 (largest)
+and blue #2563EB with a white symbol and one raised white word each. Thin #2F7BFF edge light around
+devices, tiles, object and shoulders. Swap per video: words, tag, screenshots, old-way object, tiles.
+Never: phone launcher, laptop from behind, blue light on the face, another company's shirt logo,
+anything important under the duration stamp.
+
+### DEV TECH DARK — YouTube dev/framework thumbnails (INFO-RICH, on request only)
+For a normal video use only its colours, light and logo style, in the OUTCOME 3D style (`AI.md` §5).
 From the Grit Framework thumbnail ([case study](../examples/thumbnail-grit-case-study.md)).
 Deep navy #0B1220 backdrop with a faint #1E3A6E blueprint grid (~8%, fading to edges, slightly
 defocused) and a soft light pool behind the presenter. Presenter = real photo, cut out, right 45%,

@@ -67,10 +67,19 @@
 - [ ] Demo data only
 
 ## YouTube thumbnail
-- [ ] ≤ 3 elements, ≤ 4 words, text doesn't repeat the title
-- [ ] Readable at 168×94 (squint test); face 30–40% of height, eyes sharp
+- [ ] Made for ONE named viewer; hide the title and it still raises a question
+- [ ] The outcome (app, terminal, product) is the biggest thing, tilted in 3D
+- [ ] ≤ 4 groups (headline, outcome, you, one icon set), ≤ 4 words, text doesn't just repeat the title
+- [ ] Say-it-back test: in 2 seconds, no title, a stranger knows what it is and what changed
+- [ ] Screens show the finished app itself (not the phone launcher, login or an empty state)
+- [ ] No other company's logo on clothing
+- [ ] Clear depth: at least 3 layers overlap, every floating object has thickness and shadows
+- [ ] Top-half test: cover the bottom 50% — eyes, text and part of the object still work
+- [ ] Readable at 168×94 (squint test); face 28–40% of height, clear and unchanged
+- [ ] Expression matches the emotion (no default smile on a pain or doubt video)
 - [ ] Bottom-right corner clear (duration stamp)
-- [ ] Everything shown is really in the video
+- [ ] Everything shown is in the video, or plainly symbolic of its problem
+- [ ] 3 versions ready for Test & Compare, one big change each
 
 ## Text (read letter by letter)
 - [ ] Every word matches the brief exactly

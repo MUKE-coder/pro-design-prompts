@@ -23,14 +23,19 @@ Timestamps:
 [00:00 ...]
 [...]
 
-Style: [MINIMAL / INFO-RICH / you choose]
-Channel recipe: [e.g. DEV TECH DARK / none]
+Who should click: [one kind of person, and what bothers them today]
+They should feel: [worried / curious / surprised / … / you choose]
+The outcome to show big: [app home screen / dashboard / terminal result / product]
+Show it on: [laptop / phone / both / terminal]
+Style: OUTCOME 3D   [or FACE-LED / INFO-RICH if you really want it]
+Channel recipe: [CLUB APP 3D (app demos) / DEV TECH DARK / none]
 Channel colours / font: [#hex, #hex / "use the inspiration's"]
 Must not include: [...]
 ```
 
 **What happens next:**
-1. The AI reads your video and shows a **Video Read** (promise, payoff moment, curiosity gap, proof, emotion).
+1. The AI reads your video and shows a **Video Read** (viewer, desire, pain, question, emotion, proof),
+   then **3 different concepts** to choose from.
 2. It asks you **at least 6 questions**, each with a suggested default, plus an **Assets I Need** list
    (better photo, screenshots, logo, recent thumbnails…). Reply `ok`, or e.g. `1 ok, 2 use B, 4 sending new photo`.
 3. It breaks down the inspiration, shows **Thumbnail Decisions**, a **WOW concept** and the **PSD layer plan**, then gives you the prompt with an
@@ -49,6 +54,11 @@ Must not include: [...]
 | Text too small | "Make the text 30% larger and cut it to [2] words: "…". Keep everything else identical." |
 | Dashboard as a mockup | "Show IMAGE n [in a browser window / on a laptop / as a zoomed callout] — exactly as provided, no retyped UI." |
 | A/B test | "Same thumbnail, variation B: only change the text to "…"." |
+| Looks flat | "Add real depth: tilt the mockup 15°, bring the card in front of the screen, give every object thickness and two shadows. Keep my face, the text and the screen content identical." |
+| Face too big | "Make me smaller and the app bigger: my face 33% of the height, the app 55% of the frame." |
+| Too busy | "List every element. Keep the headline, the outcome, me and one icon set. Delete the rest and make the outcome bigger." |
+| Nobody would click | "Hide the title: what question does this raise? If none, give me 3 new concepts." |
+| Fails on TV | "Move the text, my eyes and the object into the top half. Keep everything else identical." |
 | Shorts version | "Re-lay this out as a 9:16 Shorts cover. Keep text in the centre 60%." |
 
 ## When ChatGPT keeps drifting your face
