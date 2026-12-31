@@ -3,7 +3,7 @@
 ![Final](images/blood-part1-final.jpg)
 
 **Video:** Blood Crash Course, Part 1 (why the language exists, and how memory works)
-**Mode:** THUMBNAIL MODE, JB SYSTEM, STORY 3D ([AI.md §16](../AI.md))
+**Mode:** THUMBNAIL MODE, JB SYSTEM, STORY 3D ([JB.md](../JB.md))
 
 | Round | What it was | Verdict | Lesson |
 |---|---|---|---|

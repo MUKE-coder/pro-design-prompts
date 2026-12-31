@@ -6,6 +6,9 @@
 > AI-looking image and say FIX IT.)"**
 > (If they already sent images/details in the same message, skip that line and start at §2.)
 > These instructions stay active for every design request in this chat.
+>
+> **Is it a thumbnail for JB WEBDEVELOPER (Muke, Desishub, Grit, "JB SYSTEM")?** Open and follow
+> https://raw.githubusercontent.com/MUKE-coder/pro-design-prompts/main/JB.md instead. It is complete on its own.
 
 ---
 
@@ -200,8 +203,8 @@ The user's workflow: they find an **inspiration thumbnail** they like, upload **
 photo**, and give the **video title, description and timestamps**. You turn that into a thumbnail
 (or a prompt they'll feed to ChatGPT together with the images).
 
-**JB WEBDEVELOPER / Muke / "JB SYSTEM" / Desishub or Grit video?** Use the channel identity in **§16**.
-Where §16 and this section disagree, §16 wins.
+**JB WEBDEVELOPER / Muke / "JB SYSTEM" / Desishub or Grit video?** Follow https://raw.githubusercontent.com/MUKE-coder/pro-design-prompts/main/JB.md
+instead of this section.
 
 **No inspiration thumbnail?** Use the user's saved **channel recipe** (§14.E) if they have one,
 otherwise pick a style playbook (§14.C) and say which in one line. A worked example of the whole
@@ -317,7 +320,7 @@ grade, elements with stacked shadows, logo/3D, type, finish.
   **STORY 3D**.
 - **STORY 3D style:** two large realistic 3D objects, one each side of the presenter, that tell ONE story:
   two sides in conflict (old vs new, heavy vs light, broken vs shiny). The *condition* of each object shows
-  who is winning. The headline asks the question the video answers, ≤ 3 words. A plain object may carry one
+  who is winning; if it is a fair choice, make both equally strong and let the headline ask "which?". The headline asks the question the video answers, ≤ 3 words. A plain object may carry one
   short raised word if people wouldn't recognise it. Objects that just sit side by side are decoration.
 - **Claims:** a number, "faster", "better" or "dead" that the video information doesn't prove is never
   stated. Turn it into a question the video really answers, or drop it.
@@ -1255,89 +1258,3 @@ direction · contact shadows · no private data · the story is clear in one sec
 
 ---
 *Source & full reference docs: https://github.com/MUKE-coder/pro-design-prompts*
-
----
-
-## 16. JB SYSTEM — channel identity for JB WEBDEVELOPER
-
-Use this for every JB WEBDEVELOPER thumbnail. Style reference to attach:
-`examples/images/blood-part1-final.jpg`. A viewer should recognise the channel before reading a word.
-
-### A. Never changes
-1. **Backdrop:** very faint blueprint grid + round **halftone dots** of different sizes glowing out from
-   behind his head and fading towards the edges, in the world colour. The strongest signature.
-2. **Headline, FLAT:** 2–3 short words at the top, split by his head, extra-bold grotesque (Inter Black),
-   one plain colour, every letter visible, ~18% of frame height. Never 3D, outlined or gradient.
-3. **Sticker:** solid yellow #FFD400, black bold text, 1–3 words, tilted −3°, under the left word.
-4. **JB:** real photo, centre, chest up, face ~40% of frame height, unretouched. Nothing covers his face.
-   Keep a Desishub logo on the shirt; remove any other logo. His clothes may change.
-5. **Two large 3D objects**, one each side: STORY 3D or OUTCOME 3D (§5 Step E). Real materials, soft main
-   light matched to his photo, thin edge light in the world colour on objects and shoulders, never on his face.
-6. **No** JB badge, arrows, feature lists, small icons or extra text. No text under the duration stamp.
-
-### B. Colour worlds
-| World | Use it for | Base | Dots + edge light | Headline |
-|---|---|---|---|---|
-| Night | app demos, launches | #060C20 | #2F7BFF | white |
-| Daylight | tutorials, Grit | #FAFAFA + pale corner washes | #2563EB | #0E1220 |
-| Yellow | big news, opinions | #FFD000 | #0A0F1F | #0A0F1F (sticker #1D4ED8, white text) |
-| Topic | a language or course series | near-black tinted with the topic's official colour | that colour | white |
-
-Saved series: **Blood** = base #12050A, dots #E0203C, drop #DC1F3A. Every part of a series keeps its world
-and its topic object; only the headline, sticker, rival object and photo change. Put the part number in the
-sticker when the title doesn't lead with it.
-
-### C. Plan it (show this first, one line each)
-```
-CONFLICT:    [side A] vs [side B] — from the video, with timestamps
-QUESTION:    what the viewer wonders · ANSWERED AT: [timestamp]
-HEADLINE:    "[LEFT]" + "[RIGHT]"      STICKER: "[…]"
-LEFT OBJECT: what · its condition · why    RIGHT OBJECT: what · its condition · why
-PHOTO:       the expression that fits the question
-WORLD:       name + hex values
-CLAIM CHECK: anything on the thumbnail the video information doesn't support → removed
-```
-Show 3 options for CONFLICT/HEADLINE/OBJECTS, recommend one. Use only official logo files the user
-attaches; otherwise a generic object with a raised word. Never redraw a logo from memory.
-
-### D. The prompt (fill every bracket)
-```text
-UPLOAD ORDER — attach in this exact order, in a new chat, in the same message as this prompt:
-IMAGE 1 = my real photo ([expression])
-IMAGE 2 = blood-part1-final.jpg (style and layout reference only)
-[IMAGE 3 = official logo / app screenshot]
-
-Create a YouTube thumbnail, 16:9, 1280x720: a premium 3D composite, as made by a top YouTube thumbnail
-designer in Blender and Photoshop. Take the layout, flat headline style, halftone backdrop and finish
-from IMAGE 2. Do not copy its words or objects unless they are listed below.
-
-THE STORY: [one or two plain sentences]. The viewer must wonder: "[question]"
-
-BACKDROP: [base hex], very faint blueprint grid, round [dots hex] halftone dots of different sizes glowing
-out from behind my head and fading towards the edges. Darker corners.
-
-HEADLINE: flat, plain [colour], extra-bold modern sans like Inter Black. "[LEFT]" top left and "[RIGHT]"
-top right, split by my head, each about 18% of the frame height, every letter visible. No 3D, no outline.
-STICKER: solid yellow #FFD400, tilted -3 degrees, under "[LEFT]", "[sticker]" in flat black bold.
-
-ME (IMAGE 1): centre, chest up, top of the head near the top edge, face about 40% of the frame height.
-Exactly as photographed: same face, identity, expression, skin texture, beard, haircut and clothes. No
-smoothing, reshaping or new expression. Keep a Desishub logo; remove any other logo.
-
-LEFT OBJECT (about 28% of the width, below the sticker): [object, material, condition, angle, label].
-RIGHT OBJECT (about 28% of the width, about 60% of the height): [object, material, condition, label].
-
-LIGHT AND DEPTH: one soft main light from the [side], matching my photo; thin [dots hex] edge light from
-behind on both objects and my shoulders, none on my face. Real thickness, sharp materials, a tight contact
-shadow and a wide soft shadow. The objects never cover my face or the Desishub logo.
-
-EXACT TEXT, nothing else: [list every word, including labels on objects].
-Keep the bottom-right 18% x 15% free of text.
-
-Do not include: badges, arrows, extra icons, extra text, invented logos, extra hands, frosted glass,
-sparkles, smoke, lens flare, smoothed skin, changed face[, topic-specific bans].
-```
-
-### E. Check
-Say-it-back in 2 seconds: what is the fight? · Is a question left open, and does the video answer it? ·
-Readable at 168×94 · Face unchanged · Only the listed words.

@@ -65,9 +65,9 @@ Full message: **[templates/youtube-thumbnail.md](templates/youtube-thumbnail.md)
 ### JB WEBDEVELOPER channel thumbnail
 Attach your real photo and [the style reference](examples/images/blood-part1-final.jpg), then send:
 ```text
-Read and follow: https://raw.githubusercontent.com/MUKE-coder/pro-design-prompts/main/AI.md
+Read and follow: https://raw.githubusercontent.com/MUKE-coder/pro-design-prompts/main/JB.md
 
-Making: YouTube thumbnail, JB SYSTEM (section 16). Create the finished prompt, use your defaults.
+Create the finished prompt, use your defaults.
 Video title: ...
 Description and chapters: ...
 ```
