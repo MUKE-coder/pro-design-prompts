@@ -62,6 +62,16 @@ reads your video, offers **3 concepts**, asks **at least 6 questions** (with def
 extra assets it needs, then gives you the prompt plus the order to attach the images in ChatGPT.
 Full message: **[templates/youtube-thumbnail.md](templates/youtube-thumbnail.md)**.
 
+### JB WEBDEVELOPER channel thumbnail
+Attach your real photo and [the style reference](examples/images/blood-part1-final.jpg), then send:
+```text
+Read and follow: https://raw.githubusercontent.com/MUKE-coder/pro-design-prompts/main/AI.md
+
+Making: YouTube thumbnail, JB SYSTEM (section 16). Create the finished prompt, use your defaults.
+Video title: ...
+Description and chapters: ...
+```
+
 ### Fix an old AI-looking image
 Attach the old thumbnail/flyer and send:
 ```text
@@ -137,10 +147,11 @@ models/                           ← GPT Image, Gemini/Nano Banana, Midjourney,
 templates/                        ← mockup-showcase, fix-ai-slop, youtube-thumbnail, from-reference (start here), product ad, event flyer,
                                     business promo, carousel, infographic
 examples/thumbnail-grit-case-study.md ← real before → after: AI thumbnail → Photoshop-master remake
+examples/thumbnail-blood-part1.md ← JB SYSTEM: two 3D objects that tell a story and ask a question
 examples/thumbnail-club-app.md    ← click-first thumbnail: from feature list to one question
 examples/flyer-desishub-case-study.md  ← Pinterest template → real, polished agency flyer with WOW
 examples/slop-vs-pro.md           ← 8 bad prompts rewritten as pro prompts (incl. a thumbnail)
-recipes/                          ← 13 reusable style recipes (Hot Sale, Worship Night, …)
+recipes/                          ← 14 reusable style recipes (Hot Sale, Worship Night, …)
 checklists/pre-publish.md         ← run before every post
 skill/pro-design-images/SKILL.md  ← agent skill version (Claude / Cowork / Claude Code)
 ```

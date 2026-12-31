@@ -89,7 +89,10 @@ Inputs: inspiration thumbnail + user's real photo + video title, description, ti
    brand/series look, audience, honesty check, exclusions, A/B) **+ an "Assets I need" list**
    (better photos, real screenshots, logo, recent thumbnails). Wait for answers.
 3. Thumbnail Breakdown → Thumbnail Decisions → prompt starting with the UPLOAD ORDER block.
-Style: **OUTCOME 3D by default for every video**: the result is the hero, the presenter supports it.
+JB WEBDEVELOPER video → use the channel identity in `AI.md` §16; it overrides the rules below.
+Style: finished app/product/result → **OUTCOME 3D** (the result is the hero, the presenter supports it).
+Explainer, comparison, news or course → **STORY 3D** (two big 3D objects in conflict + a question the video
+answers). Never state an unproven claim.
 FACE-LED or INFO-RICH only when the user asks. Always a PSD layer plan.
 Rules: 4 groups max: ≤ 4 giant words set behind · the real mockup/terminal/product at 45–60% of the frame,
 tilted in 3D · presenter's face 28–40% of height, clear and

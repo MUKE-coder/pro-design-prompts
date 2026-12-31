@@ -60,11 +60,18 @@ Never: glitter, bokeh, gold sparkles, chrome text.
 
 ## Channel recipes (saved from approved work)
 
-### CLUB APP 3D — app demos and launches (THE DEFAULT CHANNEL LOOK)
+### JB SYSTEM — the JB WEBDEVELOPER identity (START HERE for every JB thumbnail)
+Lives in **[AI.md §16](../AI.md)** so an AI that only opens that link has it: fixed elements, colour worlds
+(Night / Daylight / Yellow / Topic), the planning block and the fill-in prompt. Backdrop idea from
+[thumbnail-prompt](https://github.com/MUKE-coder/thumbnail-prompt). Example:
+[Blood Part 1](../examples/thumbnail-blood-part1.md). Ready to paste:
+[templates/jb-thumbnail-prompt.txt](../templates/jb-thumbnail-prompt.txt).
+
+### CLUB APP 3D — app demos and launches (use with JB SYSTEM, Night world)
 From the Club App thumbnail ([case study](../examples/thumbnail-club-app.md)).
 Near-black navy #050A1C with a royal-blue #1D4ED8 light pool behind the centre. Headline = the plain name
-of the thing in two giant white words split by the presenter's head, heavy rounded grotesque, thick 3D
-letters with deep-blue #12307A sides. One yellow #FFD400 tilted sticker under the second word, black
+of the thing in two giant white words split by the presenter's head, heavy grotesque, flat
+white (the original used 3D letters; JB now prefers flat text). One yellow #FFD400 tilted sticker under the second word, black
 italic, ≤ 2 words, saying what changed. Presenter = real photo, centred, chest up, face ~34% of height,
 no hands. Finished app on an unbranded laptop at left (screen facing us, turned ~15°) and a phone right
 of centre, in front, sharpest. The phone rises out of an object that means the old way (ledger, paper
