@@ -63,7 +63,7 @@ extra assets it needs, then gives you the prompt plus the order to attach the im
 Full message: **[templates/youtube-thumbnail.md](templates/youtube-thumbnail.md)**.
 
 ### JB WEBDEVELOPER channel thumbnail
-Attach your real photo and [the style reference](examples/images/blood-part1-final.jpg), then send:
+Attach your real photo and [the hands and glow reference](examples/images/jb-hands-glow-reference.jpg), then send:
 ```text
 Read and follow: https://raw.githubusercontent.com/MUKE-coder/pro-design-prompts/main/JB.md
 
@@ -147,7 +147,7 @@ models/                           ← GPT Image, Gemini/Nano Banana, Midjourney,
 templates/                        ← mockup-showcase, fix-ai-slop, youtube-thumbnail, from-reference (start here), product ad, event flyer,
                                     business promo, carousel, infographic
 examples/thumbnail-grit-case-study.md ← real before → after: AI thumbnail → Photoshop-master remake
-examples/thumbnail-blood-part1.md ← JB SYSTEM: two 3D objects that tell a story and ask a question
+examples/thumbnail-blood-part1.md ← JB SYSTEM: a named fight, sharp modern objects, one Photoshop WOW
 examples/thumbnail-club-app.md    ← click-first thumbnail: from feature list to one question
 examples/flyer-desishub-case-study.md  ← Pinterest template → real, polished agency flyer with WOW
 examples/slop-vs-pro.md           ← 8 bad prompts rewritten as pro prompts (incl. a thumbnail)

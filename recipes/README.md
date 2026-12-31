@@ -61,8 +61,8 @@ Never: glitter, bokeh, gold sparkles, chrome text.
 ## Channel recipes (saved from approved work)
 
 ### JB SYSTEM — the JB WEBDEVELOPER identity (START HERE for every JB thumbnail)
-Lives in **[JB.md](../JB.md)** one short link the AI can follow on its own: fixed elements, colour worlds
-(Night / Daylight / Yellow / Topic), the planning block and the fill-in prompt. Backdrop idea from
+Lives in **[JB.md](../JB.md)** one short link the AI can follow on its own: fixed elements, sharp
+modern objects, nine WOW moves, colour worlds, the planning block and the fill-in prompt. Backdrop idea from
 [thumbnail-prompt](https://github.com/MUKE-coder/thumbnail-prompt). Example:
 [Blood Part 1](../examples/thumbnail-blood-part1.md). Ready to paste:
 [templates/jb-thumbnail-prompt.txt](../templates/jb-thumbnail-prompt.txt).

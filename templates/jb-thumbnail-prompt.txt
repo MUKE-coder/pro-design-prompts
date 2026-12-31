@@ -1,60 +1,10 @@
-JB WEBDEVELOPER — REUSABLE THUMBNAIL PROMPT
-Attach in this order, then paste everything below the line and fill in the VIDEO part:
-IMAGE 1 = my real photo, with an expression that fits the question
-IMAGE 2 = blood-part1-final.jpg (in examples/images) (my channel style)
-IMAGE 3 onwards = real logos or screenshots from the video (optional)
-------------------------------------------------------------------
+Attach: 1) your real photo, ideally already in the pose  2) examples/images/jb-hands-glow-reference.jpg
+3) official logos or screenshots (optional). Then send:
 
-You are my YouTube thumbnail designer. Work in two steps.
+Read and follow: https://raw.githubusercontent.com/MUKE-coder/pro-design-prompts/main/JB.md
 
-VIDEO
-Title: [PASTE]
-Description and chapters: [PASTE]
-Colour world: [Night / Daylight / Yellow / the topic's own colour / you choose]
-
-STEP 1 — STORY. Read the video information. Do not make an image yet. Show me 3 different ideas:
-- Conflict: which two sides, e.g. old vs new, slow vs fast, broken vs working, hard way vs easy way
-- Question: what the viewer must wonder. The video must really answer it
-- Headline: 2 or 3 short words ending in "?" when it fits, split into a left part and a right part
-- Sticker: 1 to 3 words
-- Left object and right object: what each one is, and how its condition shows who is winning
-- Expression I need in my photo
-Never use a number, speed claim or result that is not in the video information. If a claim is not
-proven there, make it a question. Recommend one idea, then stop and wait for my choice.
-
-STEP 2 — IMAGE. After I choose, create one thumbnail, 16:9, 1280x720, premium 3D composite, with the
-layout and finish of IMAGE 2 but new objects and words.
-
-ALWAYS THE SAME (my identity):
-- Backdrop: faint blueprint grid, and round halftone dots of different sizes glowing out from behind my
-  head and fading towards the edges, in the colour of the video's world
-- Headline: FLAT extra-bold modern sans like Inter Black, one plain colour, at the top, split by my head,
-  every letter visible. Never 3D, outlined or gradient
-- Sticker: solid yellow #FFD400, black bold text, tilted -3 degrees, under the left word
-- Me: centre, chest up, face about 40% of the frame height
-- Two large, realistic 3D objects, one on each side, that tell the story. Name an object with a short
-  raised 3D word only if people would not recognise it
-
-COLOUR WORLDS:
-- Night (app demos, launches): base #060C20, dots #2F7BFF, white headline
-- Daylight (tutorials): base #FAFAFA, dots #2563EB, headline #0E1220
-- Yellow (big news, opinions): base #FFD000, dots #0A0F1F, headline #0A0F1F, blue #1D4ED8 sticker with
-  white text
-- Topic colour: near-black tinted with the topic's official colour, dots in that colour, white headline
-
-IF THE VIDEO SHOWS A FINISHED APP: one object is the real app on a laptop facing us or on a phone, using
-my screenshot exactly as provided. The other object is the old way it replaces.
-
-MY PHOTO: use me exactly as photographed: same face, identity, expression, skin texture, beard, haircut
-and clothes. No smoothing, reshaping or new expression. Keep a Desishub logo, remove any other logo.
-Use logos and screenshots exactly as I attached them. Never invent or redraw a logo or app screen.
-
-FINISH: real materials and thickness, one soft main light matching my photo, thin edge light in the world
-colour on the objects and my shoulders but not my face, tight contact shadows plus wide soft shadows.
-Objects never cover my face. No text in the bottom-right 15% x 12%.
-
-Render only the words we agreed, spelled exactly. No JB badge, arrows, feature lists, small icons, extra
-text, frosted glass, sparkles, smoke, lens flare or extra hands.
-
-Before you show me the image, check: Can a stranger say what the fight is in 2 seconds? Does it leave a
-question? Is it readable at 168x94? Is my face unchanged? If not, fix it first.
+Create the finished prompt, use your defaults.
+Video title: ...
+Description and chapters: ...
+Text I want: ...        (optional)
+WOW move I want: ...    (optional, from section C)
