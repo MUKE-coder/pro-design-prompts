@@ -22,7 +22,7 @@ A viewer should recognise the channel before reading a word.
 3. **Sticker:** solid yellow #FFD400, black bold text, 1–3 words, tilted −3°, under the left word.
 4. **JB:** real photo, centre, chest up, face ~40% of frame height, unretouched. Nothing covers his face.
    Keep a Desishub logo on the shirt; remove any other logo. His clothes may change.
-5. **Two large 3D objects**, one each side: STORY 3D or OUTCOME 3D (see D). Real materials, soft main
+5. **Two large 3D objects**, one each side: STORY 3D or OUTCOME 3D (see C). Real materials, soft main
    light matched to his photo, thin edge light in the world colour on objects and shoulders, never on his face.
 6. **No** JB badge, arrows, feature lists, small icons or extra text. No text under the duration stamp.
 
