@@ -9,8 +9,10 @@
 > 3. Give the filled prompt (F) in one code block, or make the image yourself if you can.
 > 4. Add two short test versions for YouTube's Test & Compare, one big change each.
 >
-> **Reference he must attach (hands, light and glow):**
-> https://raw.githubusercontent.com/MUKE-coder/pro-design-prompts/main/examples/images/jb-hands-glow-reference.jpg
+> **Style reference he must attach (the approved look):**
+> https://raw.githubusercontent.com/MUKE-coder/pro-design-prompts/main/examples/images/blood-part1-winner.jpg
+
+**Order of reading:** headline → action → his face → label. If the eye goes anywhere else first, fix it.
 
 The goal, in this order: **stop** (a WOW nobody else in the feed has) → **understand** in 2 seconds → **ask**
 a question they must click to answer.
@@ -18,15 +20,18 @@ a question they must click to answer.
 ## A. Never changes
 1. **Backdrop:** very faint blueprint grid + round **halftone dots** of different sizes glowing out from
    behind his head and fading towards the edges, in the world colour.
-2. **Headline, FLAT:** the exact question the viewer has, up to 5 words ("Is Blood Faster than Rust?"), at
-   the top, split by his head on 1–2 lines, extra-bold grotesque (Inter Black), every letter visible. White or
-   near-black; the one or two names being compared may use their own colour. Never 3D, outlined or gradient.
-   A vague teaser ("Who Cleans?") fails: name the thing and the fight.
-3. **Sticker:** solid yellow #FFD400, black bold text, tilted −3°, under the left side: the label, e.g.
-   "Part 1: Memory Management".
-4. **Callout (optional):** one number or claim, ≤ 3 words, next to the object it is about.
-5. **JB:** real face, unretouched, centre, face ~35–40% of frame height, nothing covering it. He
-   **interacts** with the story: holds, offers, weighs, pulls or pushes it. Remove any shirt logo except Desishub.
+2. **Headline, FLAT, in ONE unbroken block** that reads in a single glance: ≤ 3 words on 2 lines ("Faster /
+   than Rust?"), beside him, left aligned, extra-bold grotesque (Inter Black). Line 1 ~23% of the frame
+   height, line 2 ~16%. White or near-black, with ONE key word in its object's colour. It names the fight and
+   ends in the viewer's question. **Never split a sentence around his head** and never repeat a word the
+   objects already say. Plain, dark (or plain light) background behind it. Never 3D, outlined or gradient.
+3. **Label:** one small solid yellow #FFD400 label, tilted −2°, right under the headline: the part or topic,
+   e.g. "Part 1: Memory Management". No other text boxes.
+4. **One moment of action**, not a display: freeze the exact second something happens (impact, launch, break,
+   reveal). One cause, one result, moving left → right. Two objects sitting still side by side fail.
+5. **JB:** real face, unretouched, in the left third, ~40% of frame height, with an expression that fits. He
+   **causes** the action with ONE simple gesture. Easy for AI: pointing finger, open palm, fist, holding one box.
+   Avoid: finger flicks, snaps, V signs, interlocked fingers. Remove any shirt logo except Desishub.
 6. **No** JB badge, feature lists, small icons or filler text. No text under the duration stamp.
 
 ## B. Objects: sharp and modern, always
@@ -47,6 +52,7 @@ it is not a WOW.
 
 | Move | What happens | Good for |
 |---|---|---|
+| **Tiny effort, huge result** | he points or taps, and the object shoots off, smashes through something and knocks the rival away *(Blood Part 1)* | speed, X vs Y, new tools |
 | **Held power** | the two rivals float above his open hands and light his palms, shirt and jaw | X vs Y |
 | **Frozen vs fast** | one side locked in crystal ice, the other blasting off in light trails | speed, performance |
 | **Burst through the screen** | the object smashes out of a terminal, laptop or phone towards the viewer | launches, new tools |
@@ -79,7 +85,8 @@ into a statement.
 ## E. Plan it (show this first, one line each)
 ```
 FIGHT:       [side A] vs [side B], from the MAIN part of the video, with timestamps
-HEADLINE:    the question · STICKER · CALLOUT
+HEADLINE:    line 1 / line 2 (≤ 3 words) · LABEL
+THE MOMENT:  the exact second we freeze: cause → impact → result
 WOW MOVE:    name from C + what exactly happens, in one sentence
 JB DOES:     what his hands and face do
 SIDE A:      sharp modern object · how we see it is losing   SIDE B: object · how we see it is winning
@@ -91,7 +98,7 @@ CLAIM CHECK: what is proven, what is asked as a question, what was removed
 ```text
 UPLOAD ORDER — attach in this exact order, in a new chat, in the same message as this prompt:
 IMAGE 1 = my real photo (my face; best if I am already doing the pose: [pose])
-IMAGE 2 = jb-hands-glow-reference.jpg (hand pose, glow and light quality only)
+IMAGE 2 = blood-part1-winner.jpg (layout, text style, light and finish; not its objects or words)
 [IMAGE 3 = official logo / app screenshot]
 
 Create a YouTube thumbnail, 16:9, 1280x720: an award-level Photoshop photo manipulation. A real photo of
@@ -99,23 +106,26 @@ me combined with razor-sharp, modern 3D objects, so well blended that it looks i
 
 THE STORY: [one or two plain sentences]. The viewer must wonder: "[question]"
 
-THE WOW (the first thing people notice): [the one move, described physically: what touches what, what
-breaks, where the light goes].
+THE WOW, one single action from left to right, frozen at the exact moment of impact:
+1. My hand: [simple gesture] and [the small burst of light it starts].
+2. THE HERO (centre): [object, material, direction, ~27% of the frame width, short raised word]. [Its trail.]
+3. THE IMPACT (right): [what it hits and how that breaks into clean, sharp pieces].
+4. THE RIVAL (far right): [object, colour, short raised word, how it is thrown aside].
+5. BREAKING THE FRAME: [1-2 large pieces] fly at the viewer, slightly out of focus, past the right and bottom
+   edges. They never cover the text or my face.
 
-BACKDROP: [base hex], very faint blueprint grid, round [dots hex] halftone dots of different sizes glowing
-out from behind my head and fading towards the edges.
+TEXT, one unbroken block, top right, left aligned, exactly as in IMAGE 2:
+Line 1: "[word]" in [colour], about 23% of the frame height
+Line 2: "[words]" with "[key word]" in [its object's colour], directly under it, about 16% of the height
+Flat extra-bold modern sans like Inter Black. No 3D, outline, glow or gradient. Nothing touches the letters.
+LABEL: one small solid yellow #FFD400 label, tilted -2 degrees, right under line 2, black bold: "[label]"
 
-HEADLINE: flat extra-bold modern sans like Inter Black, [colour], at the top, split by my head:
-[line by line, left part / right part, size]. Every letter visible. No 3D, no outline, no gradient.
-STICKER: solid yellow #FFD400, black bold text, tilted -3 degrees, [position]: "[label]"
-CALLOUT: [style and position]: "[≤ 3 words]"
+BACKDROP: [base hex]. Round [dots hex] halftone dots of different sizes glow out from behind my head only and
+fade before they reach the text. A soft [rival light hex] glow behind the impact. Plain behind the headline.
 
-ME (IMAGE 1): centre, chest up, face about 37% of the frame height. Exactly my face: same identity,
-features, skin texture, beard and haircut. No smoothing or reshaping. [What my hands do.] Natural hands
-with five fingers, matching my skin tone. [Shirt.]
-
-LEFT SIDE (viewer's left): [object, material, state, size, label].
-RIGHT SIDE (viewer's right): [object, material, state, size, label].
+ME (IMAGE 1): in the left third, chest up, face about 40% of the frame height. Exactly my face: same identity,
+features, expression, skin texture, beard and haircut. No smoothing or reshaping. One natural hand, [simple
+gesture], four fingers and one thumb with normal joints, matching my skin tone. [Shirt.]
 
 MATERIALS: brand-new, clean and sharp, like a 2027 product render: polished metal, clear glass, crisp edges,
 studio reflections. Nothing dirty, rusty, dusty, worn or cartoonish.
@@ -132,5 +142,5 @@ hands or fingers, badges, lens flare, bokeh, smoothed skin, changed face[, topic
 
 ## G. Check
 Is there one impossible thing that makes people stop? · Can a stranger repeat the question after 2 seconds? ·
-Is everything sharp, clean and modern? · Readable at 168×94 (headline first, WOW second)? · Face and hands
+Is everything sharp, clean and modern? · Readable at 168×94 (headline in one glance, WOW second)? · Face and hands
 real? · Only the listed words? If the WOW is weak, make it bigger before adding anything.

@@ -1,4 +1,4 @@
-Attach: 1) your real photo, ideally already in the pose  2) examples/images/jb-hands-glow-reference.jpg
+Attach: 1) your real photo, ideally already in the pose  2) examples/images/blood-part1-winner.jpg
 3) official logos or screenshots (optional). Then send:
 
 Read and follow: https://raw.githubusercontent.com/MUKE-coder/pro-design-prompts/main/JB.md

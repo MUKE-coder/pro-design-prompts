@@ -63,7 +63,7 @@ extra assets it needs, then gives you the prompt plus the order to attach the im
 Full message: **[templates/youtube-thumbnail.md](templates/youtube-thumbnail.md)**.
 
 ### JB WEBDEVELOPER channel thumbnail
-Attach your real photo and [the hands and glow reference](examples/images/jb-hands-glow-reference.jpg), then send:
+Attach your real photo and [the style reference](examples/images/blood-part1-winner.jpg), then send:
 ```text
 Read and follow: https://raw.githubusercontent.com/MUKE-coder/pro-design-prompts/main/JB.md
 
