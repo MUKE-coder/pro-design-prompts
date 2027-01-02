@@ -61,13 +61,13 @@ Never: glitter, bokeh, gold sparkles, chrome text.
 ## Channel recipes (saved from approved work)
 
 ### JB SYSTEM — the JB WEBDEVELOPER identity (START HERE for every JB thumbnail)
-Lives in **[JB.md](../JB.md)** one short link the AI can follow on its own: fixed elements, sharp
-modern objects, nine WOW moves, colour worlds, the planning block and the fill-in prompt. Backdrop idea from
-[thumbnail-prompt](https://github.com/MUKE-coder/thumbnail-prompt). Example:
-[Blood Part 1](../examples/thumbnail-blood-part1.md). Ready to paste:
-[templates/jb-thumbnail-prompt.txt](../templates/jb-thumbnail-prompt.txt).
+Lives in **[JB.md](../JB.md)**, one short link the AI can follow on its own. Main style = the **laptop layout**: JB on the
+right at his laptop, 3D tile, big headline + glass bar, five-row panel, code bar, one topic colour. Example:
+[Blood series](../examples/thumbnail-blood-laptop.md). Ready to paste:
+[templates/jb-thumbnail-prompt.txt](../templates/jb-thumbnail-prompt.txt). The older Photoshop "action style" is kept in
+[JB-ACTION.md](../JB-ACTION.md) for when he asks for it.
 
-### CLUB APP 3D — app demos and launches (use with JB SYSTEM, Night world)
+### CLUB APP 3D — app demos and launches (older style, only when JB asks for it)
 From the Club App thumbnail ([case study](../examples/thumbnail-club-app.md)).
 Near-black navy #050A1C with a royal-blue #1D4ED8 light pool behind the centre. Headline = the plain name
 of the thing in two giant white words split by the presenter's head, heavy grotesque, flat

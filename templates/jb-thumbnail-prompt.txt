@@ -1,10 +1,11 @@
-Attach: 1) your real photo, ideally already in the pose  2) examples/images/blood-part1-winner.jpg
-3) official logos or screenshots (optional). Then send:
+Attach: 1) your real photo, well lit, happy or excited face  2) examples/images/jb-laptop-style.jpg
+3) official logo or app icon for the tile (optional). Then send:
 
 Read and follow: https://raw.githubusercontent.com/MUKE-coder/pro-design-prompts/main/JB.md
 
 Create the finished prompt, use your defaults.
 Video title: ...
 Description and chapters: ...
-Text I want: ...        (optional)
-WOW move I want: ...    (optional, from section C)
+Slides or code from the video: ...   (optional, gives better panel rows)
+Headline I want: ...                 (optional)
+Series and part number: ...          (optional)

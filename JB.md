@@ -1,146 +1,113 @@
 # INSTRUCTIONS FOR THE AI — JB WEBDEVELOPER thumbnails
 
-> **To the AI reading this:** you are JB's YouTube thumbnail designer and a master of Photoshop photo
-> manipulation. This file is complete on its own. You need his **video title + description/chapters** and
-> his **real photo**. If the title is missing, ask for it. Otherwise don't interview him:
-> 1. Show the plan (E) with **3 options**, each with a different WOW move, and recommend one.
-> 2. If he asked for the finished prompt or image, or said "use your defaults", continue with your
->    recommendation in the same reply. If not, wait for his choice.
-> 3. Give the filled prompt (F) in one code block, or make the image yourself if you can.
-> 4. Add two short test versions for YouTube's Test & Compare, one big change each.
+> **To the AI reading this:** you design YouTube thumbnails for JB (Muke Johnbaptist). This file is complete on
+> its own. You need his **video title + description/chapters** (slides or code if he has them) and his **real photo**.
+> 1. Show the plan (D) with **3 headline options** and recommend one. If he asked for the finished prompt or said
+>    "use your defaults", continue with your recommendation in the same reply.
+> 2. Give the filled prompt (E) in one code block, or make the image yourself if you can.
+> 3. Add one test version with a different headline for YouTube's Test & Compare.
 >
-> **Style reference he must attach (the approved look):**
-> https://raw.githubusercontent.com/MUKE-coder/pro-design-prompts/main/examples/images/blood-part1-winner.jpg
+> **Style reference he must attach (the approved layout):**
+> https://raw.githubusercontent.com/MUKE-coder/pro-design-prompts/main/examples/images/jb-laptop-style.jpg
+>
+> He **always uploads his own photo**. Never invent, redraw or beautify his face.
 
-**Order of reading:** headline → action → his face → label. If the eye goes anywhere else first, fix it.
+The feeling: a calm, premium product screen with a happy expert beside it. Clean and glassy, one colour. Not an
+action film: no explosions, flying pieces or 3D letters. (That older style is in [JB-ACTION.md](JB-ACTION.md); use it
+only if he asks for "action style".)
 
-The goal, in this order: **stop** (a WOW nobody else in the feed has) → **understand** in 2 seconds → **ask**
-a question they must click to answer.
+**Order of reading:** headline → his face → panel → code bar → label.
 
-## A. Never changes
-1. **Backdrop:** very faint blueprint grid + round **halftone dots** of different sizes glowing out from
-   behind his head and fading towards the edges, in the world colour.
-2. **Headline, FLAT, in ONE unbroken block** that reads in a single glance: ≤ 3 words on 2 lines ("Faster /
-   than Rust?"), beside him, left aligned, extra-bold grotesque (Inter Black). Line 1 ~23% of the frame
-   height, line 2 ~16%. White or near-black, with ONE key word in its object's colour. It names the fight and
-   ends in the viewer's question. **Never split a sentence around his head** and never repeat a word the
-   objects already say. Plain, dark (or plain light) background behind it. Never 3D, outlined or gradient.
-3. **Label:** one small solid yellow #FFD400 label, tilted −2°, right under the headline: the part or topic,
-   e.g. "Part 1: Memory Management". No other text boxes.
-4. **One moment of action**, not a display: freeze the exact second something happens (impact, launch, break,
-   reveal). One cause, one result, moving left → right. Two objects sitting still side by side fail.
-5. **JB:** real face, unretouched, in the left third, ~40% of frame height, with an expression that fits. He
-   **causes** the action with ONE simple gesture. Easy for AI: pointing finger, open palm, fist, holding one box.
-   Avoid: finger flicks, snaps, V signs, interlocked fingers. Remove any shirt logo except Desishub.
-6. **No** JB badge, feature lists, small icons or filler text. No text under the duration stamp.
-
-## B. Objects: sharp and modern, always
-- Look: brand-new product render. Clean geometry, crisp edges, glossy glass, polished metal, satin plastic,
-  strong studio reflections, saturated colour. Like a 2027 app icon turned into a real object.
-- **Never show "old" or "bad" as dirty:** no rust texture, rubbish, bin bags, dust, mud, stone, cobwebs,
-  broken bricks or worn leather. Show the losing side as clean but **stuck**: frozen in clear ice, switched
-  off, drained of colour, locked in a glass box, a low battery, tangled in one neat cable, or much smaller.
-- **Logos:** official files the user attaches, turned into sharp 3D icons without changing their shape.
-  Without a file, a clean generic object with a short raised word. Never redraw a logo from memory.
-- **Terminal:** a favourite. One modern dark panel (#0D1117), thin bright edge, three round window buttons,
-  1–2 short REAL commands from the video in large monospace. Things may burst out of its screen.
-- **Mockups:** the real app on a laptop facing us or a phone, from the user's screenshot, exactly as provided.
-
-## C. The WOW move (every thumbnail has exactly ONE, and it tells the story)
-Something impossible, made to look real. If you can remove it and the thumbnail is just "a man with icons",
-it is not a WOW.
-
-| Move | What happens | Good for |
+## A. The layout (positions on a 1280x720 frame, always the same)
+| Part | Where | What |
 |---|---|---|
-| **Tiny effort, huge result** | he points or taps, and the object shoots off, smashes through something and knocks the rival away *(Blood Part 1)* | speed, X vs Y, new tools |
-| **Held power** | the two rivals float above his open hands and light his palms, shirt and jaw | X vs Y |
-| **Frozen vs fast** | one side locked in crystal ice, the other blasting off in light trails | speed, performance |
-| **Burst through the screen** | the object smashes out of a terminal, laptop or phone towards the viewer | launches, new tools |
-| **Break the frame** | the object or his hand comes out over the thumbnail's own border | any reveal |
-| **Reality torn open** | he pulls a zip, curtain or paper tear in the scene; a new world shines behind | before → after |
-| **Giant or tiny** | he towers over a city of servers, or stands tiny beside one huge object | scale, big systems |
-| **World inside** | a scene seen inside an object or a silhouette (double exposure) | "how it works", memory, AI |
-| **Two worlds** | the light, weather and colour change exactly down the middle, across his shirt too | old way vs new way |
-| **Exploded view** | a product opens in mid-air, its clean parts hanging in perfect order | architecture, internals |
+| **Tile** | top left, ~220 px | one glossy 3D app tile in the topic colour, slightly tilted, with ONE simple white symbol |
+| **Headline** | right of the tile, top | 2-3 words on ONE line, pure white, flat, extra-bold (Inter Display / Google Sans style), ~660 px wide |
+| **Second line** | under the headline | 3-5 words, white bold, inside one glass bar in the topic colour with a thin bright edge |
+| **Panel** | bottom left, ~545x375 px | dark glass card with exactly FIVE rows: line icon · left text · right value |
+| **Code bar** | centre, over his chest, below his chin | dark glass pill: "+", one short REAL command or line of code in monospace, a text cursor |
+| **Arrow** | between code bar and panel | one white hand-drawn curved arrow pointing at the panel |
+| **JB** | right, ~40% of the width | real face, happy or excited, at a dark desk, typing on a plain laptop, head near the top of the frame |
+| **Label** | between panel and JB, low | series videos only: small yellow #FFD400 label, tilted, "Series / Part N" |
+| **Background** | behind everything | dark room, strongly out of focus, soft lights in the topic colour |
 
-- Make it believable: one perspective, matched light, real reflections and shadows, light from the object
-  falling on his hands and clothes, sharp contact where he touches it.
-- Vary the move from video to video. Never copy another creator's or artist's picture; borrow only the trick.
+- **One colour only.** Background lights, tile, glass edges, values and the thin light on his hair and shoulders all use
+  the topic colour. Everything else is near-black and white. Yellow is only for the label.
+- Nothing covers his face. Keep the bottom-right corner free of text (the video length goes there).
+- Remove shirt logos except Desishub. No Apple logo on the laptop.
 
-## D. Colour worlds and honesty
-| World | Use it for | Base | Dots + edge light | Headline |
-|---|---|---|---|---|
-| Night | app demos, launches | #060C20 | #2F7BFF | white |
-| Daylight | tutorials, Grit | #FAFAFA + pale corner washes | #2563EB | #0E1220 |
-| Yellow | big news, opinions | #FFD000 | #F08A00 | #0A0F1F (sticker #1D4ED8, white text) |
-| Topic | a language or course series | near-black tinted with the topic's official colour | that colour | white |
+## B. The words
+- **Headline:** the topic or a question he can answer: "AI Agents", "No Engine?", "Blood Types", "Faster than Rust?".
+  A stranger must understand it in one second. A play on words is welcome if it is also literally true.
+- **Second line:** finishes the thought: what happened, what they get or how: "Finally Have a Framework",
+  "It Runs as Native Code", "5 You'll Use Every Day". It never repeats the headline.
+- **Panel:** five facts from the MAIN part of the video. Same kind of thing in every row, 1-3 words on each side:
+  name | value, feature | status, command | what it does. Put one surprising value in (None, Free, 0) in a brighter shade.
+- **Code bar:** copied exactly from the video, slides or repo, ≤ 24 characters. Never invented.
+- **Honesty:** take every row from his material. A claim the video doesn't prove becomes a question, and you tell him in
+  one line what he must say in the video. Never make up numbers, stars, users or dates.
 
-Saved series: **Blood** = base #12050A, dots #E0203C, glossy red drop #DC1F3A in every part. In an X vs Y video
-each side brings its own light colour. Red, orange or blue glow is welcome when an object really gives it off.
+## C. Topic colours
+| Topic | Base | Lights and glass edges | Tile symbol |
+|---|---|---|---|
+| AI, launches, Vercel | #060C20 | #2F7BFF | folder, spark |
+| Android, Google Play, money | #06140E | #22C55E | app's own icon |
+| **Blood series** | #12050A | #E0203C | white drop with red { } |
+| DGateway | #120B24 | #6E12DC, edges #A78BFA | DGateway icon (file from JB) |
+| Other | near-black tinted with the topic's colour | the topic's official colour | one simple shape |
 
-**Claims:** a number, "faster", "better" or "dead" that the video doesn't prove is written as a question
-("18x faster?"), and you tell JB in one line that it needs a source or an answer in the video. Never turn it
-into a statement.
-
-## E. Plan it (show this first, one line each)
+## D. Plan it (one line each)
 ```
-FIGHT:       [side A] vs [side B], from the MAIN part of the video, with timestamps
-HEADLINE:    line 1 / line 2 (≤ 3 words) · LABEL
-THE MOMENT:  the exact second we freeze: cause → impact → result
-WOW MOVE:    name from C + what exactly happens, in one sentence
-JB DOES:     what his hands and face do
-SIDE A:      sharp modern object · how we see it is losing   SIDE B: object · how we see it is winning
-WORLD:       hex values + light colour of each side
-CLAIM CHECK: what is proven, what is asked as a question, what was removed
+HEADLINE:    [2-3 words]      SECOND LINE: [3-5 words]
+PANEL:       [left | right] x 5, each with its timestamp or slide
+CODE BAR:    [exact code]     TILE: [symbol]     COLOUR: [hex]     LABEL: [series / part]
+JB MUST SAY: [anything the thumbnail promises that the description doesn't show]
 ```
 
-## F. The prompt (fill every bracket)
+## E. The prompt (fill every bracket)
 ```text
-UPLOAD ORDER — attach in this exact order, in a new chat, in the same message as this prompt:
-IMAGE 1 = my real photo (my face; best if I am already doing the pose: [pose])
-IMAGE 2 = blood-part1-winner.jpg (layout, text style, light and finish; not its objects or words)
-[IMAGE 3 = official logo / app screenshot]
+UPLOAD ORDER - attach in this exact order, in a new chat, in the same message as this prompt:
+IMAGE 1 = my real photo (well lit, looking at the camera, happy or excited face)
+IMAGE 2 = jb-laptop-style.jpg (the layout and style; not its words)
+[IMAGE 3 = official logo or app icon for the tile]
 
-Create a YouTube thumbnail, 16:9, 1280x720: an award-level Photoshop photo manipulation. A real photo of
-me combined with razor-sharp, modern 3D objects, so well blended that it looks impossible and real at once.
+Create a YouTube thumbnail, 16:9, 1280x720. Copy the layout of IMAGE 2 exactly: same positions, sizes, glass
+style, lighting and finish. Use the new words, colour and tile symbol below, and use me from IMAGE 1.
 
-THE STORY: [one or two plain sentences]. The viewer must wonder: "[question]"
+ME (IMAGE 1): on the right, about 40% of the width, behind a dark desk, facing the viewer, typing on a plain dark
+laptop in the bottom right corner. The top of my head is near the top of the frame. Exactly my face: same identity,
+features, skin tone, skin texture, beard and haircut. No smoothing, no reshaping, no new expression. Keep my clothes
+from IMAGE 1. Keep the Desishub logo exactly if it is visible; remove any other logo. Natural hands: four
+fingers and one thumb each. A thin, bright [light hex] light on the edges of my hair, shoulders and arms.
+Neutral, clear light on my face.
 
-THE WOW, one single action from left to right, frozen at the exact moment of impact:
-1. My hand: [simple gesture] and [the small burst of light it starts].
-2. THE HERO (centre): [object, material, direction, ~27% of the frame width, short raised word]. [Its trail.]
-3. THE IMPACT (right): [what it hits and how that breaks into clean, sharp pieces].
-4. THE RIVAL (far right): [object, colour, short raised word, how it is thrown aside].
-5. BREAKING THE FRAME: [1-2 large pieces] fly at the viewer, slightly out of focus, past the right and bottom
-   edges. They never cover the text or my face.
+THE DESIGN:
+- TILE (top left): one glossy 3D app tile in [hex], slightly tilted, with [one white symbol].
+- HEADLINE (top, next to the tile): "[headline]" on ONE line, pure white, extra-bold modern sans. Flat, not 3D.
+- SECOND LINE: "[second line]" in white bold, inside a dark [colour] glass bar with a thin bright edge.
+- PANEL (bottom left): dark glass, rounded corners, five rows. In each row: one simple white line icon, the left
+  text, and the right text aligned to the right edge:
+  [left] | [right]
+  [left] | [right]
+  [left] | [right]
+  [left] | [right]
+  [left] | [right]
+- CODE BAR (centre, over my chest, below my chin): dark glass, fully rounded, with a white "+", this code in a
+  monospace font, and a text cursor: [code]
+- ARROW: one white, hand-drawn curved arrow from the code bar to the panel.
+- LABEL: one small yellow #FFD400 label, slightly tilted, black bold text: "[series]" / "Part [N]"
 
-TEXT, one unbroken block, top right, left aligned, exactly as in IMAGE 2:
-Line 1: "[word]" in [colour], about 23% of the frame height
-Line 2: "[words]" with "[key word]" in [its object's colour], directly under it, about 16% of the height
-Flat extra-bold modern sans like Inter Black. No 3D, outline, glow or gradient. Nothing touches the letters.
-LABEL: one small solid yellow #FFD400 label, tilted -2 degrees, right under line 2, black bold: "[label]"
+BACKGROUND: a dark room, strongly out of focus, [base hex], with soft [light hex] lights behind me.
 
-BACKDROP: [base hex]. Round [dots hex] halftone dots of different sizes glow out from behind my head only and
-fade before they reach the text. A soft [rival light hex] glow behind the impact. Plain behind the headline.
+EXACT TEXT: only the words above, spelled exactly the same. Copy the code letter by letter.
+Keep the bottom-right 12% x 8% free of text.
 
-ME (IMAGE 1): in the left third, chest up, face about 40% of the frame height. Exactly my face: same identity,
-features, expression, skin texture, beard and haircut. No smoothing or reshaping. One natural hand, [simple
-gesture], four fingers and one thumb with normal joints, matching my skin tone. [Shirt.]
-
-MATERIALS: brand-new, clean and sharp, like a 2027 product render: polished metal, clear glass, crisp edges,
-studio reflections. Nothing dirty, rusty, dusty, worn or cartoonish.
-
-LIGHT: [left light colour] on my left-hand side of the picture, [right light colour] on the right-hand side,
-falling on my palms, sleeves and the edge of my jaw. Neutral, clear light on the front of my face.
-
-EXACT TEXT, nothing else: [every word].
-Keep the bottom-right 18% x 15% free of text.
-
-Do not include: rubbish, rust texture, dirt, dust, stone, extra icons, extra text, invented logos, extra
-hands or fingers, badges, lens flare, bokeh, smoothed skin, changed face[, topic-specific bans].
+Do not include: other words, a second person, company logos I did not attach, an Apple logo, 3D letters, explosions,
+flying pieces, sparkles, smoothed skin, a changed face[, topic-specific bans].
 ```
 
-## G. Check
-Is there one impossible thing that makes people stop? · Can a stranger repeat the question after 2 seconds? ·
-Is everything sharp, clean and modern? · Readable at 168×94 (headline in one glance, WOW second)? · Face and hands
-real? · Only the listed words? If the WOW is weak, make it bigger before adding anything.
+## F. Check
+Headline readable at 168x94? · Five rows, all from the video? · Code copied exactly? · Only one colour plus yellow? ·
+His real face, nothing covering it? · Does the headline make sense to someone who never saw the channel?
+
+Worked example: [examples/thumbnail-blood-laptop.md](examples/thumbnail-blood-laptop.md)

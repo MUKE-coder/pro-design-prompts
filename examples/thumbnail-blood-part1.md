@@ -5,7 +5,7 @@
 *Round 3 is kept as [history](images/blood-part1-final.jpg); its rusty style is no longer used.*
 
 **Video:** Blood Crash Course, Part 1 (why the language exists, and how memory works)
-**Mode:** THUMBNAIL MODE, JB SYSTEM ([JB.md](../JB.md))
+**Mode:** JB ACTION STYLE ([JB-ACTION.md](../JB-ACTION.md)). JB's main style is now the [laptop layout](thumbnail-blood-laptop.md).
 
 | Round | What it was | Verdict | Lesson |
 |---|---|---|---|
